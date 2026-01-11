@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jamuna Curry Kasai - Dinner Menu</title>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Poppins:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="global-header">
+        <div class="logo-area">
+            <a href="index.html">
+                <h1>Jamuna</h1>
+                <p>Kasai Spice Garden</p>
+            </a>
+        </div>
+        <nav class="nav-bar">
+            <ul>
+                <li><a href="index.html#home" class="nav-link" data-lang-ja="ホーム" data-lang-en="Home">ホーム</a></li>
+                <li><a href="index.html#menu" class="nav-link" data-lang-ja="メニュー" data-lang-en="Menu">メニュー</a></li>
+                <li><a href="index.html#access" class="nav-link" data-lang-ja="店舗情報" data-lang-en="Info">店舗情報</a></li>
+            </ul>
+        </nav>
+        <button id="lang-toggle" class="lang-btn">English</button>
+    </header>
+
+    <div class="menu-page-container">
+
+        <header class="menu-page-header">
+            <h1 class="menu-page-title">Dinner Menu</h1>
+            <p class="menu-page-subtitle" data-lang-ja="特別な夜を彩る、本格スパイス料理とお酒。"
+                data-lang-en="Authentic spiced dishes and drinks for a special evening.">
+                特別な夜を彩る、本格スパイス料理とお酒。
+            </p>
+            <span class="menu-time-info" data-lang-ja="17:00 - 22:30" data-lang-en="17:00 - 22:30">
+                17:00 - 22:30
+            </span>
+        </header>
+
+        <div class="menu-grid">
+
+            <div class="detail-card">
+                <div class="detail-card-image" style="background-image: url('assets/images/feast.png');"></div>
+                <div class="detail-card-header">
+                    <h3 data-lang-ja="カップルセット (2名様)" data-lang-en="Couple Set (For 2)">カップルセット (2名様)</h3>
+                </div>
+                <div class="detail-card-body">
+                    <div class="detail-contents"
+                        data-lang-ja="<ul><li>カレー2種</li><li>ナン & ライス</li><li>タンドリーチキン 2P</li><li>サラダ & ドリンク</li></ul>"
+                        data-lang-en="<ul><li>2 Curries</li><li>Nan & Rice</li><li>Tandoori Chicken 2P</li><li>Salad & Drink</li></ul>">
+                        <ul>
+                            <li>カレー2種</li>
+                            <li>ナン & ライス</li>
+                            <li>タンドリーチキン 2P</li>
+                            <li>サラダ & ドリンク</li>
+                        </ul>
+                    </div>
+                    <div class="detail-price">
+                        ¥2,800 <span>(税込)</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="detail-card">
+                <div class="detail-card-image" style="background-image: url('assets/images/chef.png');"></div>
+                <div class="detail-card-header">
+                    <h3 data-lang-ja="飲み放題コース (2H)" data-lang-en="All-You-Can-Drink (2H)">飲み放題コース (2H)</h3>
+                </div>
+                <div class="detail-card-body">
+                    <div class="detail-contents"
+                        data-lang-ja="<ul><li>料理5品 (チキン、サラダ等)</li><li>カレー & ナン食べ放題</li><li>生ビール含む飲み放題</li></ul>"
+                        data-lang-en="<ul><li>5 Dishes (Chicken, Salad, etc)</li><li>Curry & Nan All-you-can-eat</li><li>Includes Draft Beer</li></ul>">
+                        <ul>
+                            <li>料理5品 (チキン、サラダ等)</li>
+                            <li>カレー & ナン食べ放題</li>
+                            <li>生ビール含む飲み放題</li>
+                        </ul>
+                    </div>
+                    <div class="detail-price">
+                        ¥3,500 <span>(税込)</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="detail-card">
+                <div class="detail-card-image" style="background-image: url('assets/images/spice.png');"></div>
+                <div class="detail-card-header">
+                    <h3 data-lang-ja="おつまみ" data-lang-en="Appetizers">おつまみ</h3>
+                </div>
+                <div class="detail-card-body">
+                    <div class="detail-contents"
+                        data-lang-ja="<ul><li>タンドリーチキン (2P)</li><li>シークカバブ</li><li>サモサ</li><li>生春巻き</li></ul>"
+                        data-lang-en="<ul><li>Tandoori Chicken (2P)</li><li>Seekh Kebab</li><li>Samosa</li><li>Fresh Spring Rolls</li></ul>">
+                        <ul>
+                            <li>タンドリーチキン (2P)</li>
+                            <li>シークカバブ</li>
+                            <li>サモサ</li>
+                            <li>生春巻き</li>
+                        </ul>
+                    </div>
+                    <div class="detail-price">
+                        from ¥400
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <section class="curry-selection-section">
+            <h3 class="curry-section-title" data-lang-ja="おすすめ単品カレー" data-lang-en="Recommended Curries">
+                おすすめ単品カレー
+            </h3>
+            <ul class="curry-tag-list">
+                <li class="curry-tag" data-lang-ja="バターチキン" data-lang-en="Butter Chicken">バターチキン</li>
+                <li class="curry-tag" data-lang-ja="マトンマサラ" data-lang-en="Mutton Masala">マトンマサラ</li>
+                <li class="curry-tag" data-lang-ja="プラウンカレー (海老)" data-lang-en="Prawn Curry">プラウンカレー (海老)</li>
+                <li class="curry-tag" data-lang-ja="ダルカレー (豆)" data-lang-en="Dal Curry">ダルカレー (豆)</li>
+                <li class="curry-tag" data-lang-ja="アルゴビ (芋・カリフラワー)" data-lang-en="Aloo Gobi">アルゴビ (芋・カリフラワー)</li>
+                <li class="curry-tag" data-lang-ja="チキンティッカマサラ" data-lang-en="Chicken Tikka Masala">チキンティッカマサラ</li>
+            </ul>
+        </section>
+
+        <a href="index.html" class="back-link">← Back to Top</a>
+    </div>
+
+    <script>
+        const langToggle = document.getElementById('lang-toggle');
+        let currentLang = 'ja';
+
+        langToggle.addEventListener('click', () => {
+            currentLang = currentLang === 'ja' ? 'en' : 'ja';
+
+            document.querySelectorAll('[data-lang-ja]').forEach(el => {
+                if (currentLang === 'en') {
+                    el.innerHTML = el.getAttribute('data-lang-en');
+                } else {
+                    el.innerHTML = el.getAttribute('data-lang-ja');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

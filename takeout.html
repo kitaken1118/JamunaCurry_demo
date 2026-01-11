@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jamuna Curry Kasai - Takeout Menu</title>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Poppins:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="global-header">
+        <div class="logo-area">
+            <a href="index.html">
+                <h1>Jamuna</h1>
+                <p>Kasai Spice Garden</p>
+            </a>
+        </div>
+        <nav class="nav-bar">
+            <ul>
+                <li><a href="index.html#home" class="nav-link" data-lang-ja="ホーム" data-lang-en="Home">ホーム</a></li>
+                <li><a href="index.html#menu" class="nav-link" data-lang-ja="メニュー" data-lang-en="Menu">メニュー</a></li>
+                <li><a href="index.html#access" class="nav-link" data-lang-ja="店舗情報" data-lang-en="Info">店舗情報</a></li>
+            </ul>
+        </nav>
+        <button id="lang-toggle" class="lang-btn">English</button>
+    </header>
+
+    <div class="menu-page-container">
+
+        <header class="menu-page-header">
+            <h1 class="menu-page-title">Takeout Menu</h1>
+            <p class="menu-page-subtitle" data-lang-ja="ご自宅やオフィスで本格カレーを。"
+                data-lang-en="Enjoy authentic curry at home or office.">
+                ご自宅やオフィスで本格カレーを。
+            </p>
+            <span class="menu-time-info" data-lang-ja="11:00 - 22:00" data-lang-en="11:00 - 22:00">
+                11:00 - 22:00
+            </span>
+        </header>
+
+        <div class="menu-grid">
+
+            <div class="detail-card">
+                <div class="detail-card-image" style="background-image: url('assets/images/bento.png');"></div>
+                <div class="detail-card-header">
+                    <h3 data-lang-ja="カレー弁当" data-lang-en="Curry Bento">カレー弁当</h3>
+                </div>
+                <div class="detail-card-body">
+                    <div class="detail-contents"
+                        data-lang-ja="<ul><li>お好きなカレー1種</li><li>ナン または ライス</li><li>(サラダは付きません)</li></ul>"
+                        data-lang-en="<ul><li>1 Curry of your choice</li><li>Nan or Rice</li><li>(No salad included)</li></ul>">
+                        <ul>
+                            <li>お好きなカレー1種</li>
+                            <li>ナン または ライス</li>
+                            <li>(サラダは付きません)</li>
+                        </ul>
+                    </div>
+                    <div class="detail-price">
+                        ¥700 <span>(税込)</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="detail-card">
+                <div class="detail-card-image" style="background-image: url('assets/images/cheese_nan.png');"></div>
+                <div class="detail-card-header">
+                    <h3 data-lang-ja="チーズナン弁当" data-lang-en="Cheese Nan Bento">チーズナン弁当</h3>
+                </div>
+                <div class="detail-card-body">
+                    <div class="detail-contents"
+                        data-lang-ja="<ul><li>お好きなカレー1種</li><li>チーズナン</li><li>ミニライス付き</li></ul>"
+                        data-lang-en="<ul><li>1 Curry of your choice</li><li>Cheese Nan</li><li>Mini Rice</li></ul>">
+                        <ul>
+                            <li>お好きなカレー1種</li>
+                            <li>チーズナン</li>
+                            <li>ミニライス付き</li>
+                        </ul>
+                    </div>
+                    <div class="detail-price">
+                        ¥1,050 <span>(税込)</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="detail-card">
+                <div class="detail-card-image" style="background-image: url('assets/images/tandoori.png');"></div>
+                <div class="detail-card-header">
+                    <h3 data-lang-ja="サイドメニュー" data-lang-en="Side Menu">サイドメニュー</h3>
+                </div>
+                <div class="detail-card-body">
+                    <div class="detail-contents"
+                        data-lang-ja="<ul><li>単品ナン ¥300</li><li>チーズナン ¥500</li><li>タンドリーチキン(1P) ¥400</li></ul>"
+                        data-lang-en="<ul><li>Plain Nan ¥300</li><li>Cheese Nan ¥500</li><li>Tandoori Chicken(1P) ¥400</li></ul>">
+                        <ul>
+                            <li>単品ナン ¥300</li>
+                            <li>チーズナン ¥500</li>
+                            <li>タンドリーチキン(1P) ¥400</li>
+                        </ul>
+                    </div>
+                    <div class="detail-price">
+                        from ¥300
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <a href="index.html" class="back-link">← Back to Top</a>
+    </div>
+
+    <script>
+        const langToggle = document.getElementById('lang-toggle');
+        let currentLang = 'ja';
+
+        langToggle.addEventListener('click', () => {
+            currentLang = currentLang === 'ja' ? 'en' : 'ja';
+
+            document.querySelectorAll('[data-lang-ja]').forEach(el => {
+                if (currentLang === 'en') {
+                    el.innerHTML = el.getAttribute('data-lang-en');
+                } else {
+                    el.innerHTML = el.getAttribute('data-lang-ja');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

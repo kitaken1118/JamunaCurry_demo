@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jamuna Curry Kasai - Lunch Menu</title>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Poppins:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Inline styles removed for unification -->
+</head>
+
+<body>
+
+    <header class="global-header">
+        <div class="logo-area">
+            <a href="index.html">
+                <h1>Jamuna</h1>
+                <p>Kasai Spice Garden</p>
+            </a>
+        </div>
+        <nav class="nav-bar">
+            <ul>
+                <li><a href="index.html#home" class="nav-link" data-lang-ja="ホーム" data-lang-en="Home">ホーム</a></li>
+                <li><a href="index.html#menu" class="nav-link" data-lang-ja="メニュー" data-lang-en="Menu">メニュー</a></li>
+                <li><a href="index.html#access" class="nav-link" data-lang-ja="店舗情報" data-lang-en="Info">店舗情報</a></li>
+            </ul>
+        </nav>
+        <button id="lang-toggle" class="lang-btn">English</button>
+    </header>
+
+    <div class="menu-page-container">
+
+        <header class="menu-page-header">
+            <h1 class="menu-page-title">Lunch Menu</h1>
+            <p class="menu-page-subtitle" data-lang-ja="本場の味をお手頃価格で。ナン・ライスおかわり自由！"
+                data-lang-en="Authentic taste at a reasonable price. Refill Nan & Rice Free!">
+                本場の味をお手頃価格で。ナン・ライスおかわり自由！
+            </p>
+            <span class="menu-time-info" data-lang-ja="11:00 - 15:00" data-lang-en="11:00 - 15:00">
+                11:00 - 15:00
+            </span>
+        </header>
+
+        <div class="menu-grid">
+
+            <div class="detail-card">
+                <div class="detail-card-image" style="background-image: url('assets/images/curry.png');"></div>
+                <div class="detail-card-header">
+                    <h3>A Set</h3>
+                </div>
+                <div class="detail-card-body">
+                    <div class="detail-contents"
+                        data-lang-ja="<ul><li>お好きなカレー1種</li><li>ナン または ライス</li><li>サラダ</li><li>ソフトドリンク</li></ul>"
+                        data-lang-en="<ul><li>1 Curry of your choice</li><li>Nan or Rice</li><li>Salad</li><li>Soft Drink</li></ul>">
+                        <ul>
+                            <li>お好きなカレー1種</li>
+                            <li>ナン または ライス</li>
+                            <li>サラダ</li>
+                            <li>ソフトドリンク</li>
+                        </ul>
+                    </div>
+                    <div class="detail-price">
+                        ¥850 <span>(税込)</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="detail-card">
+                <div class="detail-card-image" style="background-image: url('assets/images/curry.png');"></div>
+                <div class="detail-card-header">
+                    <h3>B Set</h3>
+                </div>
+                <div class="detail-card-body">
+                    <div class="detail-contents"
+                        data-lang-ja="<ul><li>お好きなカレー2種</li><li>ナン または ライス</li><li>サラダ / チキンティッカ</li><li>ソフトドリンク</li></ul>"
+                        data-lang-en="<ul><li>2 Curries of your choice</li><li>Nan or Rice</li><li>Salad / Chicken Tikka</li><li>Soft Drink</li></ul>">
+                        <ul>
+                            <li>お好きなカレー2種</li>
+                            <li>ナン または ライス</li>
+                            <li>サラダ / チキンティッカ</li>
+                            <li>ソフトドリンク</li>
+                        </ul>
+                    </div>
+                    <div class="detail-price">
+                        ¥1,050 <span>(税込)</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="detail-card">
+                <div class="detail-card-image" style="background-image: url('assets/images/curry.png');"></div>
+                <!-- Highlighted card can have different border color via inline style or modifier class if needed, keeping simple for now -->
+                <div class="detail-card-header">
+                    <h3 data-lang-ja="チーズナンセット" data-lang-en="Cheese Nan Set">
+                        チーズナンセット
+                    </h3>
+                </div>
+                <div class="detail-card-body">
+                    <div class="detail-contents"
+                        data-lang-ja="<ul><li>お好きなカレー1種</li><li>とろ〜りチーズナン</li><li>サラダ</li><li>ソフトドリンク</li></ul>"
+                        data-lang-en="<ul><li>1 Curry of your choice</li><li>Melty Cheese Nan</li><li>Salad</li><li>Soft Drink</li></ul>">
+                        <ul>
+                            <li>お好きなカレー1種</li>
+                            <li>とろ〜りチーズナン</li>
+                            <li>サラダ</li>
+                            <li>ソフトドリンク</li>
+                        </ul>
+                    </div>
+                    <div class="detail-price">
+                        ¥1,250 <span>(税込)</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <section class="curry-selection-section">
+            <h3 class="curry-section-title" data-lang-ja="選べるカレー" data-lang-en="Choice of Curry">
+                選べるカレー
+            </h3>
+            <ul class="curry-tag-list">
+                <li class="curry-tag" data-lang-ja="日替わりカレー" data-lang-en="Daily Special">日替わりカレー</li>
+                <li class="curry-tag" data-lang-ja="チキンカレー" data-lang-en="Chicken Curry">チキンカレー</li>
+                <li class="curry-tag" data-lang-ja="キーマカレー" data-lang-en="Keema Curry">キーマカレー</li>
+                <li class="curry-tag" data-lang-ja="野菜カレー" data-lang-en="Vegetable Curry">野菜カレー</li>
+                <li class="curry-tag" data-lang-ja="マトンカレー" data-lang-en="Mutton Curry">マトンカレー</li>
+                <li class="curry-tag" data-lang-ja="サグチキン" data-lang-en="Saag Chicken">サグチキン</li>
+                <li class="curry-tag" data-lang-ja="バターチキン (+100円)" data-lang-en="Butter Chicken (+$1)">バターチキン (+100円)
+                </li>
+            </ul>
+        </section>
+
+        <div class="options-grid">
+
+            <div class="option-box">
+                <span class="option-title" data-lang-ja="辛さレベル" data-lang-en="Spice Level">辛さレベル</span>
+                <p class="option-text" data-lang-ja="甘口 / 普通 / 中辛 / 辛口 / 激辛"
+                    data-lang-en="Mild / Normal / Hot / Very Hot / Super Hot">
+                    甘口 / 普通 / 中辛 / 辛口 / 激辛
+                </p>
+            </div>
+
+            <div class="option-box">
+                <span class="option-title" data-lang-ja="セットドリンク" data-lang-en="Set Drink">セットドリンク</span>
+                <p class="option-text" data-lang-ja="ラッシー、マンゴーラッシー、チャイ(Ice/Hot)、コーヒー(Ice/Hot)、ウーロン茶"
+                    data-lang-en="Lassi, Mango Lassi, Chai (Ice/Hot), Coffee (Ice/Hot), Oolong Tea">
+                    ラッシー、マンゴーラッシー、チャイ(Ice/Hot)、コーヒー(Ice/Hot)、ウーロン茶
+                </p>
+            </div>
+
+        </div>
+
+        <a href="index.html" class="back-link">← Back to Top</a>
+    </div>
+
+    <script>
+        const langToggle = document.getElementById('lang-toggle');
+        let currentLang = 'ja';
+
+        langToggle.addEventListener('click', () => {
+            currentLang = currentLang === 'ja' ? 'en' : 'ja';
+
+            document.querySelectorAll('[data-lang-ja]').forEach(el => {
+                if (currentLang === 'en') {
+                    el.innerHTML = el.getAttribute('data-lang-en');
+                } else {
+                    el.innerHTML = el.getAttribute('data-lang-ja');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
